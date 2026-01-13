@@ -1,0 +1,57 @@
+/* color palette from <https://github.com/vuejs/theme> */
+:root {
+  --sds-primary: #7b144b;
+  --sds-secondary: #17233e;
+  --sds-primary-fade: #f1e7ec;
+  --sds-error: #c80046;
+  --sds-info: #4285f4;
+  --sds-success: #4caf50;
+  --sds-warning: #febe11;
+  --sds-background: #f9f9f9;
+  --sds-border: #d1d1d1;
+  --sds-text-primary: #17233e;
+}
+
+/* semantic color variables for this project
+:root {
+  --color-background: var(--vt-c-white);
+  --color-background-soft: var(--vt-c-white-soft);
+  --color-background-mute: var(--vt-c-white-mute);
+
+  --color-border: var(--vt-c-divider-light-2);
+  --color-border-hover: var(--vt-c-divider-light-1);
+
+  --color-heading: var(--vt-c-text-light-1);
+  --color-text: var(--vt-c-text-light-1);
+
+  --section-gap: 160px;
+} */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  font-weight: normal;
+}
+
+body {
+  min-height: 100vh;
+  font-family:
+    Roboto,
+    sans-serif,
+    Inter,
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    'Fira Sans',
+    'Droid Sans',
+    'Helvetica Neue';
+  font-size: 15px;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
